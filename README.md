@@ -11,7 +11,7 @@ why that approach, what broke, and how to rebuild it.
 | Repo | What it is |
 | --- | --- |
 | [homelab-docs](https://github.com/greenbeanorg/homelab-docs) | Runbooks and design docs: networking, storage, backups, power, troubleshooting, labs |
-| [homelab-automation](https://github.com/greenbeanorg/homelab-automation) | Terraform, Ansible, Kea DHCP HA, and Uptime Kuma monitors-as-code |
+| [homelab-automation](https://github.com/greenbeanorg/homelab-automation) | Ansible, Terraform and scripts behind the runbooks: DNS, firewall policy, monitoring, rolling patches, backups, Kea DHCP HA |
 | [netwatch-freebsd](https://github.com/greenbeanorg/netwatch-freebsd) | FreeBSD/OPNsense port of a Rust network monitor |
 | [greenbeanorg.github.io](https://github.com/greenbeanorg/greenbeanorg.github.io) | Source for greenbean.org |
 
